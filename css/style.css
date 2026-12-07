@@ -426,3 +426,7 @@ span.confirm { background: none; }
 @media (max-width: 900px) { .footer-top { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .footer-top { grid-template-columns: 1fr; } }
 .name-groups .role-note { display: block; font-size: .8rem; color: var(--muted); }
+.site-footer .credit { display: inline-flex; align-items: center; gap: 6px; color: rgba(255,255,255,.75); border-bottom: 1px solid rgba(217,178,106,.5); }
+.site-footer .credit:hover { color: var(--gold-bright); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.nowrap { white-space: nowrap; }
