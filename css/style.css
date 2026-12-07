@@ -449,3 +449,4 @@ h1, h2, h3, .lead, .statement, .timeline strong { font-variant-numeric: lining-n
 }
 .hero .motto { font-size: clamp(1rem, 1.6vw, 1.25rem); }
 .footer-brand .motto { font-size: .85rem; margin-top: 4px; }
+.motto-inline { font-family: var(--display); font-weight: 600; font-size: .82em; text-transform: uppercase; letter-spacing: .16em; color: var(--navy); white-space: nowrap; }
