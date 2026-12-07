@@ -307,9 +307,9 @@ em, .italic { font-family: var(--serif); font-style: italic; }
 .stat-label { font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; opacity: .85; }
 
 .ticks { list-style: none; padding: 0; margin: 0 0 1.2em; }
-.ticks li { position: relative; padding: 12px 0 12px 32px; border-bottom: 1px solid var(--line); }
+.ticks li { position: relative; padding: 12px 0 12px 26px; border-bottom: 1px solid var(--line); }
 .ticks li:last-child { border-bottom: 0; }
-.ticks li::before { content: ""; position: absolute; left: 0; top: 1.45em; width: 16px; height: 1px; background: var(--gold); }
+.ticks li::before { content: ""; position: absolute; left: 4px; top: calc(12px + .875em - 3.5px); width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
 
 .timeline { list-style: none; padding: 0; margin: 0; border-left: 1px solid var(--gold); }
 .timeline li { position: relative; padding: 0 0 28px 28px; }
