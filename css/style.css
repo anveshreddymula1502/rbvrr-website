@@ -196,12 +196,17 @@ em, .italic { font-family: var(--serif); font-style: italic; }
 .split > img, .split .frame img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
 .split > img { aspect-ratio: 4 / 3; }
 
-/* Photo with an offset gold frame */
+/* Photo with an offset gold frame; the caption sits below, clear of the frame */
+.framed { margin: 0 22px 0 0; }
 .frame { position: relative; }
 .frame::before { content: ""; position: absolute; inset: 22px -22px -22px 22px; border: 1px solid var(--gold); z-index: 0; }
 .frame img { position: relative; z-index: 1; }
-.frame figcaption { position: relative; z-index: 1; margin-top: 36px; font-size: .8rem; letter-spacing: .04em; color: var(--muted); }
-@media (max-width: 600px) { .frame::before { inset: 12px -10px -12px 12px; } }
+.framed figcaption { margin-top: 44px; font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--muted); }
+@media (max-width: 600px) {
+  .framed { margin-right: 10px; }
+  .frame::before { inset: 12px -10px -12px 12px; }
+  .framed figcaption { margin-top: 30px; }
+}
 
 /* ---------- Home: introduction ---------- */
 .intro-block { position: relative; text-align: center; overflow: hidden; }
@@ -229,7 +234,6 @@ em, .italic { font-family: var(--serif); font-style: italic; }
 .stages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
 .stage { padding: 40px 36px 8px 0; }
 .stage + .stage { padding-left: 36px; border-left: 1px solid var(--line); }
-.stage .no { display: block; font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--gold); margin-bottom: 18px; }
 .stage .grades { display: block; font-size: .7rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
 .stage h3 { font-size: 2rem; }
 .stage p { color: var(--muted); }
