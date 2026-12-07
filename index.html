@@ -14,6 +14,7 @@
   <link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/school-data.js" defer></script>
   <script src="js/main.js" defer></script>
 </head>
 <body class="home">
@@ -65,8 +66,8 @@
         <p class="body reveal">The school opened in 1981-82 in a rented building at Kanteshwar. Within a year the foundation stone of the present campus at Mubarak Nagar was laid. Today one in ten of our students studies free of charge, with free transport.</p>
         <div class="figures reveal">
           <div class="figure"><span class="num">1981</span><span class="label">Founded</span></div>
-          <div class="figure"><span class="num">1,285</span><span class="label">Students</span></div>
-          <div class="figure"><span class="num">113</span><span class="label">Staff</span></div>
+          <div class="figure"><span class="num"><span data-school="students">1,285</span></span><span class="label">Students</span></div>
+          <div class="figure"><span class="num"><span data-school="staff">113</span></span><span class="label">Staff</span></div>
           <div class="figure"><span class="num">100%</span><span class="label">First class, Class 10</span></div>
         </div>
       </div>
@@ -85,7 +86,7 @@
           <h2>Raja Bahadur Venkata Rama Reddy</h2>
           <p class="founder-dates">1869 to 1953</p>
           <p>The society and its school carry his name. On 7 December 1980, members of the community met in Nizamabad to form a society that would serve rural agricultural families, and it began its work in January 1981.</p>
-          <p>Four decades on, the society runs the school, two hostels and the Aalambana home for senior citizens, guided by the words on its crest: <span class="motto-inline">Faith and Loyalty</span>.</p>
+          <p><span data-school="decades">Four</span> decades on, the society runs the school, two hostels and the Aalambana home for senior citizens, guided by the words on its crest: <span class="motto-inline">Faith and Loyalty</span>.</p>
           <div class="actions"><a class="link-arrow" href="about.html">Read our history</a></div>
         </div>
       </div>
@@ -132,7 +133,7 @@
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Our journey</span>
-          <h2>Four decades of service</h2>
+          <h2><span data-school="decades">Four</span> decades of service</h2>
         </div>
         <ol class="journey reveal">
           <li><span class="year">1980</span><p>Members of the community meet to form the society.</p></li>
@@ -140,7 +141,7 @@
           <li><span class="year">1982</span><p>Foundation stone laid at Mubarak Nagar; the boys' hostel is built.</p></li>
           <li><span class="year">2000</span><p>The Aalambana home for senior citizens opens.</p></li>
           <li><span class="year">2009</span><p>A new hostel for girls opens on campus.</p></li>
-          <li class="now"><span class="year">Today</span><p>1,285 students and 113 staff, from Nursery to Class 10. The journey continues.</p></li>
+          <li class="now"><span class="year">Today</span><p><span data-school="students">1,285</span> students and <span data-school="staff">113</span> staff, from Nursery to Class 10. The journey continues.</p></li>
         </ol>
       </div>
     </section>

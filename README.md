@@ -31,6 +31,30 @@ site does not depend on Google. Photos were given one warm colour grade so they 
 View it through a web server, not by double-clicking the file (browsers block fonts from
 `file://`). From this folder: `python -m http.server 8765`, then open http://127.0.0.1:8765.
 
+## Updating the numbers each year
+
+All numbers that change over time live in one file, `js/school-data.js`:
+
+```js
+window.SCHOOL = {
+  founded: 1981,
+  students: 1285,
+  staff: 113,
+  hostelStudents: 294,
+  hostelTutors: 12,
+  aalambanaResidents: 41
+};
+```
+
+Change the values (plain numbers, no commas), commit and push. Every page updates:
+the home page figures and timeline, About, Academics, Facilities and Society. "Four decades"
+is worked out from `founded` and the current year, so it becomes "five decades" by itself.
+
+In the HTML these numbers are marked with `data-school="..."`. The number written inside
+that tag is only a fallback for visitors without JavaScript; it does not need updating.
+To show a new yearly number somewhere, add it to `school-data.js` and wrap the number in the
+page with `<span data-school="name">value</span>`.
+
 ## Before going live: [TO CONFIRM]
 
 Text the school still has to check has the class `confirm`. It is hidden on the normal site;

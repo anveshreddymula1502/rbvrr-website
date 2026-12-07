@@ -34,4 +34,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
+
+  // Fill numbers from js/school-data.js into every element marked data-school="name".
+  // The number written in the page stays as a fallback if the data file is missing.
+  var data = window.SCHOOL || {};
+  var words = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+  if (data.founded) data.decades = words[Math.floor((new Date().getFullYear() - data.founded) / 10)];
+  document.querySelectorAll('[data-school]').forEach(function (el) {
+    var value = data[el.getAttribute('data-school')];
+    if (value === undefined || value === '') return;
+    var text = typeof value === 'number' ? value.toLocaleString('en-IN') : String(value);
+    // Keep a capital first letter where the sentence starts with this word ("Four decades")
+    if (/^[A-Z]/.test(el.textContent)) text = text.charAt(0).toUpperCase() + text.slice(1);
+    el.textContent = text;
+  });
 });
