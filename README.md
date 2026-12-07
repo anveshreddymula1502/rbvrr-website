@@ -23,13 +23,20 @@ any web host.
 Every page repeats the same header (logo, menu) and footer. When you change one, change it
 on all eight pages.
 
-Colours are in `css/style.css` (`--blue` and `--gold`, taken from the school logo).
+Design: "heritage" style, with ivory background, deep navy text and gold only for fine lines
+and accents. Colours are at the top of `css/style.css`. Fonts are Cormorant Garamond
+(headings) and Inter (text), both under the SIL Open Font License, stored in `fonts/` so the
+site does not depend on Google. Photos were given one warm colour grade so they match.
+
+View it through a web server, not by double-clicking the file (browsers block fonts from
+`file://`). From this folder: `python -m http.server 8765`, then open http://127.0.0.1:8765.
 
 ## Before going live: [TO CONFIRM]
 
-Text the school still has to check is shown on the page with a yellow **[TO CONFIRM]** label
-(class `confirm`). Search the HTML for `class="confirm"`, replace the text, and remove the
-class. Nothing should be left with that class when the site goes live.
+Text the school still has to check has the class `confirm`. It is hidden on the normal site;
+add `?review` to the address (e.g. `index.html?review`) to see it highlighted with a yellow
+**[TO CONFIRM]** label. Search the HTML for `class="confirm"`, replace the text, and remove
+the class. Nothing should be left with that class when the site goes live.
 
 - **Phone number:** the old site shows both 08462-237683 and +91 90630 73462. Which one should
   parents call? (It appears in the top bar, footer, admissions and contact pages.)
