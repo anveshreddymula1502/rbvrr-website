@@ -1,0 +1,118 @@
+# Netlify settings. The site is plain files, so there is no build step.
+[build]
+  publish = "."
+
+# Old PHP site addresses -> new pages (keeps links in Google and WhatsApp working)
+[[redirects]]
+  from = "/index.php"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/aboutus.php"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/principal_message.php"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/vision.php"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/pre-primary.php"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/primary.php"
+  to = "/about.html"
+  status = 301
+[[redirects]]
+  from = "/societymembers.php"
+  to = "/society.html"
+  status = 301
+[[redirects]]
+  from = "/faculty.php"
+  to = "/society.html"
+  status = 301
+[[redirects]]
+  from = "/admission.php"
+  to = "/admissions.html"
+  status = 301
+[[redirects]]
+  from = "/library.php"
+  to = "/facilities.html#library"
+  status = 301
+[[redirects]]
+  from = "/computerlab.php"
+  to = "/facilities.html#labs"
+  status = 301
+[[redirects]]
+  from = "/sciencelab.php"
+  to = "/facilities.html#labs"
+  status = 301
+[[redirects]]
+  from = "/englishlab.php"
+  to = "/facilities.html#labs"
+  status = 301
+[[redirects]]
+  from = "/smartclass.php"
+  to = "/facilities.html#smart-class"
+  status = 301
+[[redirects]]
+  from = "/transport.php"
+  to = "/facilities.html#transport"
+  status = 301
+[[redirects]]
+  from = "/transport.html"
+  to = "/facilities.html#transport"
+  status = 301
+[[redirects]]
+  from = "/hostel.php"
+  to = "/facilities.html#hostel"
+  status = 301
+[[redirects]]
+  from = "/alumni.php"
+  to = "/contact.html"
+  status = 301
+[[redirects]]
+  from = "/gallery.php"
+  to = "/gallery.html"
+  status = 301
+[[redirects]]
+  from = "/photos.php"
+  to = "/gallery.html"
+  status = 301
+[[redirects]]
+  from = "/contact.php"
+  to = "/contact.html"
+  status = 301
+
+# Project files that are not part of the website
+[[redirects]]
+  from = "/README.md"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
