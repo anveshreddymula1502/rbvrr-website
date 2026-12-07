@@ -25,7 +25,7 @@ on all eight pages.
 
 Design: "heritage" style, with ivory background, deep navy text and gold only for fine lines
 and accents. Colours are at the top of `css/style.css`. Fonts are Cormorant Garamond
-(headings), Inter (text) and Cinzel (numbers and the motto), all under the SIL Open Font License, stored in `fonts/` so the
+(headings), Source Serif 4 (text), Cinzel (numbers and the motto) and Inter (small labels and buttons), all under the SIL Open Font License, stored in `fonts/` so the
 site does not depend on Google. Photos were given one warm colour grade so they match.
 
 View it through a web server, not by double-clicking the file (browsers block fonts from

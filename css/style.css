@@ -6,6 +6,9 @@
 @font-face { font-family: "Cormorant Garamond"; font-weight: 500; font-style: italic; font-display: swap; src: url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
 @font-face { font-family: "Cinzel"; font-weight: 500; font-display: swap; src: url("../fonts/cinzel-latin-500-normal.woff2") format("woff2"); }
 @font-face { font-family: "Cinzel"; font-weight: 600; font-display: swap; src: url("../fonts/cinzel-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/source-serif-4-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-weight: 400; font-style: italic; font-display: swap; src: url("../fonts/source-serif-4-latin-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("../fonts/inter-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("../fonts/inter-latin-500-normal.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("../fonts/inter-latin-600-normal.woff2") format("woff2"); }
@@ -23,7 +26,8 @@
   --line: #e3dccd;
   --serif: "Cormorant Garamond", Garamond, "Times New Roman", serif;
   --display: "Cinzel", "Trajan Pro", "Times New Roman", serif;   /* numbers and the motto */
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text: "Source Serif 4", Georgia, "Times New Roman", serif;   /* paragraphs and lists */
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;   /* labels, buttons, menu */
   --max: 1200px;
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
@@ -32,13 +36,19 @@
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  font-family: var(--sans);
-  font-size: 1rem;
-  line-height: 1.75;
+  font-family: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.72;
+  font-variant-numeric: lining-nums;
   color: var(--ink);
   background: var(--ivory);
   -webkit-font-smoothing: antialiased;
 }
+/* Small labels, buttons and the menu stay in the sans-serif */
+.site-nav a, .nav-toggle, .brand-sub, .btn, .link-arrow, .eyebrow, .scroll-cue,
+.figure .label, .stat-label, .stage .grades, .feature .grades, .person .role,
+.name-groups h3, .news-row .tag, th, .contact-list strong, .site-footer h2,
+.footer-bottom, .skip-link { font-family: var(--sans); }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--navy); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--gold); }
