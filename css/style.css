@@ -470,3 +470,29 @@ h1, h2, h3, .lead, .statement, .timeline strong { font-variant-numeric: lining-n
 .journey li.now .year, .timeline li.now strong { color: var(--gold); }
 .journey li.now .year { font-size: 1.5rem; padding-top: 4px; }
 @media (max-width: 900px) { .journey, .journey.four { grid-template-columns: 1fr; } }
+
+/* ---------- Home: opening animation (page load only) ---------- */
+@keyframes crest-in { from { opacity: 0; transform: scale(.82) rotate(-14deg); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes word-up { from { transform: translateY(105%); } to { transform: none; } }
+@keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes motto-in { from { opacity: 0; letter-spacing: .6em; } to { opacity: 1; letter-spacing: .24em; } }
+
+.home .brand img { animation: crest-in 1.1s var(--ease) .1s both; }
+.home .brand-name, .home .nav-toggle { animation: fade-in .9s var(--ease) .45s both; }
+@media (min-width: 1021px) { .home .site-nav { animation: fade-in .9s var(--ease) .45s both; } }
+.home .hero .eyebrow { animation: fade-in .8s var(--ease) .55s both; }
+.home .hero .eyebrow::before { transform-origin: left; animation: draw .8s var(--ease) .35s both; }
+.home .hero h1 .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.home .hero h1 .w > span { display: inline-block; animation: word-up .9s var(--ease) both; animation-delay: calc(.6s + var(--i) * .08s); }
+.home .hero .motto { animation: motto-in 1.2s var(--ease) 1.15s both; }
+.home .hero p.intro { animation: rise .9s var(--ease) 1.4s both; }
+.home .hero .actions { animation: rise .9s var(--ease) 1.55s both; }
+.home .scroll-cue { animation: fade-in 1s var(--ease) 1.9s both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .home .brand img, .home .brand-name, .home .site-nav, .home .nav-toggle, .home .hero .eyebrow,
+  .home .hero .eyebrow::before, .home .hero h1 .w > span, .home .hero .motto,
+  .home .hero p.intro, .home .hero .actions, .home .scroll-cue { animation: none; }
+}
