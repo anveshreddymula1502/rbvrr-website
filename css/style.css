@@ -496,3 +496,8 @@ h1, h2, h3, .lead, .statement, .timeline strong { font-variant-numeric: lining-n
   .home .hero .eyebrow::before, .home .hero h1 .w > span, .home .hero .motto,
   .home .hero p.intro, .home .hero .actions, .home .scroll-cue { animation: none; }
 }
+/* Three figures in one row, also on phones */
+.figures.three { grid-template-columns: repeat(3, 1fr); }
+.figures.three .figure:nth-child(3) { border-left: 1px solid var(--line); }
+.figures.three .figure:nth-child(n+3) { border-top: 0; }
+@media (max-width: 480px) { .figures.three .figure { padding: 28px 6px; } .figures.three .figure .label { letter-spacing: .14em; } }
